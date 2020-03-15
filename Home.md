@@ -1,0 +1,2 @@
+Welcome to the PiMafia wiki!
+Right now, this is just a stub. However, [click here](https://docs.google.com/document/d/1kYXTz9PioxnVc8np5tDDc-LolQBsHOZt1Xm0RhrJeGY/edit?usp=sharing) if you want to view this project's references!
